@@ -1,0 +1,19 @@
+form fieldset {
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  padding: 12px;
+  margin-bottom: 16px;
+}
+
+form legend {
+  font-size: 14px;
+  font-weight: bold;
+  color: #6a0dad; /* purple shade */
+  padding: 0 6px;
+}
+
+form p {
+  margin: 4px 0 0;
+  font-size: 15px;
+  color: #555;
+}
